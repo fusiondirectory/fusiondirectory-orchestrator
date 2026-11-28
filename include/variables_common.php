@@ -61,7 +61,7 @@ define("FD_ORCHESTRATOR_VERSION", "1.2"); /*! Define FusionDirectory Orchestrato
 /*!
  * \brief Minimum PHP version
  */
-define('PHP_MIN_VERSION', '7.4.0');
+define('PHP_MIN_VERSION', '8.4.0');
 
 /*!
  * \brief Toggle crashing on PHP error, used for test suites
